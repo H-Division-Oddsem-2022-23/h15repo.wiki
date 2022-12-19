@@ -10,7 +10,7 @@
 |----|----|------|-------|-------|------|
 |1|VINAY PATIL|AI|NANDGAD,BELGAVI|STOCK-MARKET,BUSINESS|<img src="https://user-images.githubusercontent.com/120408061/208312810-102a9c13-4f1d-41d9-958b-70e96f8bf560.jpg?raw=true" width="124">|
 |2|GAGAN ROLLI|EEE|VIJAYAPURA|SPORTS|<img src="https://user-images.githubusercontent.com/120408061/208312915-5a24503a-8454-4231-aee4-24db0d6be7b6.jpg?raw=true" width="124">|
-|3|S.SUSILA|EEE|BELGAUM|CYCLING,LISTENINGTO MUSIC|<img src="https://user-images.githubusercontent.com/120389970/208436057-07b6c261-ea7c-452b-9abb-344ed6bcb175.jpg"width="150" height="160">|
+|3|S.SUSILA|EEE|BELGAUM|CYCLING,LISTENINGTO MUSIC|<img src="https://user-images.githubusercontent.com/120389970/208436057-07b6c261-ea7c-452b-9abb-344ed6bcb175.jpg" width="150" height="160">|
 |4|SOUMYA|AI|BELGAVI|DANCING,FOOTBALL|<img src="https://user-images.githubusercontent.com/120408061/208313220-d774ecdf-e0b5-4089-81e9-e3cc9b9ae76a.jpg? raw=true" width="124">|
 
 
