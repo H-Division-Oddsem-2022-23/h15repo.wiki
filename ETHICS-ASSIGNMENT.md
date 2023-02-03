@@ -7,13 +7,13 @@
 # 2.SOUMYA
 |CASE STUDY 1|SOLUTION|
 |------------|--------|
-|![CASE 2](https://user-images.githubusercontent.com/120156317/216501301-bbad2a34-7f46-4362-b2c7-cca0330981a4.jpeg)|![ANS 2](https://user-images.githubusercontent.com/120156317/216501592-42e8b840-6337-4828-ab5a-77a7575d5ab5.jpeg)
+|![CASE 2](https://user-images.githubusercontent.com/120156317/216501301-bbad2a34-7f46-4362-b2c7-cca0330981a4.jpeg)|![ANS 2](https://user-images.githubusercontent.com/120156317/216501592-42e8b840-6337-4828-ab5a-77a7575d5ab5.jpeg)|
 
 
 # 3.VINAY
 |CASE STUDY 1|SOLUTION|
 |------------|--------|
-|[vinayyyyyyyy](https://user-images.githubusercontent.com/120156317/216506134-f156d894-c842-4090-8c7f-d51f11ac8abe.jpeg)|![VINAYY 2](https://user-images.githubusercontent.com/120156317/216504171-766cb2ab-e9cc-47ad-979d-a72988ab7fad.jpeg)|
+|![vinayyyyyyyy](https://user-images.githubusercontent.com/120156317/216506134-f156d894-c842-4090-8c7f-d51f11ac8abe.jpeg)|![VINAYY 2](https://user-images.githubusercontent.com/120156317/216504171-766cb2ab-e9cc-47ad-979d-a72988ab7fad.jpeg)|
 
 
 # 4.GAGAN
