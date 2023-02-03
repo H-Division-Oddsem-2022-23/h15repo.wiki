@@ -1,13 +1,13 @@
 # 1. S.SUSILA
 |CASE STUDY 1|SOLUTION|
 |------------|--------|
-|![WhatsAp](https://user-images.githubusercontent.com/120156317/216505628-13c30050-12a9-461a-9778-f0209bc86be7.jpeg)|![SUSILA AA](https://user-images.githubusercontent.com/120156317/216503283-586c7e5a-428e-4c50-84f8-a9a4c3432ea3.jpeg)|
+|![ssssss](https://user-images.githubusercontent.com/120156317/216511898-5c2c6bf8-543a-467b-b0af-7add8056f41d.jpeg)|![SUSILA AA](https://user-images.githubusercontent.com/120156317/216503283-586c7e5a-428e-4c50-84f8-a9a4c3432ea3.jpeg)|
 
 
 # 2.SOUMYA
 |CASE STUDY 2|SOLUTION|
 |------------|--------|
-|![soumyaaaaaaaaa](https://user-images.githubusercontent.com/120156317/216506618-72c5b81c-b01b-4e8f-ae2d-f72098153a62.jpeg)|![ANS 2](https://user-images.githubusercontent.com/120156317/216501592-42e8b840-6337-4828-ab5a-77a7575d5ab5.jpeg)|
+|![soumyaap](https://user-images.githubusercontent.com/120156317/216512891-6db6eb44-2639-42d6-a8ec-fb83d15ccf3e.jpeg)|![ANS 2](https://user-images.githubusercontent.com/120156317/216501592-42e8b840-6337-4828-ab5a-77a7575d5ab5.jpeg)|
 
 
 # 3.VINAY
