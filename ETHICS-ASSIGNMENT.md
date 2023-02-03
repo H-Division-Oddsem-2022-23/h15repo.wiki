@@ -1,7 +1,9 @@
 # 1.S.SUSILA
-![SUSILA](https://user-images.githubusercontent.com/120156317/216503009-35020e84-8967-4a70-be87-40780f2a56e1.jpeg)
+|CASE STUDY 1|SOLUTION|
+|------------|--------|
+|![SUSILA](https://user-images.githubusercontent.com/120156317/216503009-35020e84-8967-4a70-be87-40780f2a56e1.jpeg)|
 
-![SUSILA AA](https://user-images.githubusercontent.com/120156317/216503283-586c7e5a-428e-4c50-84f8-a9a4c3432ea3.jpeg)
+![SUSILA AA](https://user-images.githubusercontent.com/120156317/216503283-586c7e5a-428e-4c50-84f8-a9a4c3432ea3.jpeg)|
 
 
 # 2.SOUMYA
