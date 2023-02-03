@@ -5,3 +5,9 @@
 
 2.SOUMYA
 ![CASE 2](https://user-images.githubusercontent.com/120156317/216501301-bbad2a34-7f46-4362-b2c7-cca0330981a4.jpeg)
+
+
+![ANS 2](https://user-images.githubusercontent.com/120156317/216501592-42e8b840-6337-4828-ab5a-77a7575d5ab5.jpeg)
+
+
+
