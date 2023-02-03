@@ -7,7 +7,7 @@
 # 2.SOUMYA
 |CASE STUDY 1|SOLUTION|
 |------------|--------|
-|![CASE 2](https://user-images.githubusercontent.com/120156317/216501301-bbad2a34-7f46-4362-b2c7-cca0330981a4.jpeg)|![ANS 2](https://user-images.githubusercontent.com/120156317/216501592-42e8b840-6337-4828-ab5a-77a7575d5ab5.jpeg)|
+|![soumyaaaaaaaaa](https://user-images.githubusercontent.com/120156317/216506618-72c5b81c-b01b-4e8f-ae2d-f72098153a62.jpeg)|![ANS 2](https://user-images.githubusercontent.com/120156317/216501592-42e8b840-6337-4828-ab5a-77a7575d5ab5.jpeg)|
 
 
 # 3.VINAY
@@ -19,7 +19,8 @@
 # 4.GAGAN
 |CASE STUDY 1|SOLUTION|
 |------------|--------|
-|![GAGANN 2](https://user-images.githubusercontent.com/120156317/216504039-40e105d2-164a-4949-94a7-2955adf05ab3.jpeg)|![GAGANN](https://user-images.githubusercontent.com/120156317/216503615-3e390c85-75dd-4a1c-afbe-111508d5e41d.jpeg)|
+|
+|![GAGANN](https://user-images.githubusercontent.com/120156317/216503615-3e390c85-75dd-4a1c-afbe-111508d5e41d.jpeg)|
 
 
 
