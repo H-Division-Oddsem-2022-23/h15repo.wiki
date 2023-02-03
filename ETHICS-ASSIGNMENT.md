@@ -13,14 +13,13 @@
 # 3.VINAY
 |CASE STUDY 1|SOLUTION|
 |------------|--------|
-|![vinayyyyyyyy](https://user-images.githubusercontent.com/120156317/216506134-f156d894-c842-4090-8c7f-d51f11ac8abe.jpeg)|![VINAYY 2](https://user-images.githubusercontent.com/120156317/216504171-766cb2ab-e9cc-47ad-979d-a72988ab7fad.jpeg)|
+|![vainn](https://user-images.githubusercontent.com/120156317/216507412-d7c1bb71-8c5f-475b-b729-7634fc40aded.jpeg)|![VINAYY 2](https://user-images.githubusercontent.com/120156317/216504171-766cb2ab-e9cc-47ad-979d-a72988ab7fad.jpeg)|
 
 
 # 4.GAGAN
 |CASE STUDY 1|SOLUTION|
 |------------|--------|
-|
-|![GAGANN](https://user-images.githubusercontent.com/120156317/216503615-3e390c85-75dd-4a1c-afbe-111508d5e41d.jpeg)|
+|![gagannnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn](https://user-images.githubusercontent.com/120156317/216507804-4bc899b5-621a-486d-9662-5b25e5292832.jpeg)|![GAGANN](https://user-images.githubusercontent.com/120156317/216503615-3e390c85-75dd-4a1c-afbe-111508d5e41d.jpeg)|
 
 
 
