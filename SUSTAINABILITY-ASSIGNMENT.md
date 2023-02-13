@@ -1,4 +1,3 @@
-# SUSTANAIBILITY ASSIGNMENT 
+# SUSTANAIBILITY ASSIGNMENT
 
-
-![sustainn](https://user-images.githubusercontent.com/120156317/217597378-8cdbd9d7-f3c1-48f6-a110-0cf99f69fca0.png)
+![final copy](https://user-images.githubusercontent.com/120156317/218514341-86121fbb-cc54-4c0d-9376-236c0f8d089a.png)
